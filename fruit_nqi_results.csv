@@ -1,0 +1,3 @@
+fruit_id,fruit_name,energy_kcal,carbohydrates_g,protein_g,fat_g,fibre_g,sugar_g,vitamin_c_mg,potassium_mg,calcium_mg,iron_mg,source,fdc_id,NQI
+1,banana,85,20.1,0.73,0.22,1.7,15.8,9.7,193.0,10.0,0.1,USDA FoodData Central,1105073,40.05
+2,tomato,22,3.84,0.7,0.42,1.0,15.8,17.8,193.0,10.0,0.1,USDA FoodData Central,1999634,49.1
